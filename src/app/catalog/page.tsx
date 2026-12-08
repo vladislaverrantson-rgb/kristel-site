@@ -16,7 +16,6 @@ export default async function CatalogPage({ searchParams }: { searchParams: Prom
 
   return (
     <>
-      {!isSanityConfigured && <div className="demo-bar">Макет сайта · примеры товаров будут заменены настоящими через админку</div>}
       <Header />
       <main className="catalog-page">
         <div className="catalog-intro">

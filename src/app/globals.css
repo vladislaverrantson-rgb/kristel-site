@@ -90,12 +90,7 @@ blockquote {
 }
 
 .demo-bar {
-  padding: 9px 24px;
-  background: var(--paper-deep);
-  color: var(--muted);
-  font-size: 11px;
-  letter-spacing: 0.04em;
-  text-align: center;
+  display: none;
 }
 
 .site-header {

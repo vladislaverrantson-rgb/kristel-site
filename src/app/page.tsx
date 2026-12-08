@@ -19,7 +19,6 @@ const homeCategories = [
 export default async function Home() {
   return (
     <>
-      {!isSanityConfigured && <div className="demo-bar">Макет сайта · примеры товаров будут заменены настоящими через админку</div>}
       <Header />
       <main>
         <section className="hero">
