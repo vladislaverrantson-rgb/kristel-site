@@ -91,7 +91,7 @@ export default async function Home() {
               <a className="card-link" href={salon.mapUrl} target="_blank" rel="noreferrer">Открыть в 2ГИС <span aria-hidden="true">↗</span></a>
             </div>
             <div className="visit-map">
-              <MapEmbed src={salon.mapEmbedUrl} title="Kristel на карте — Новосибирск, Кирова, 25" fallbackHref={salon.mapUrl} />
+              <MapEmbed fallbackHref={salon.mapUrl} />
             </div>
           </div>
         </section>
