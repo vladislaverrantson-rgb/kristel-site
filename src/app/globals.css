@@ -548,7 +548,7 @@ blockquote {
 }
 
 .visit-map {
-  background: var(--paper) url("/images/map-fallback.jpg") center 32% / cover no-repeat;
+  background: var(--paper);
   min-height: 560px;
   position: relative;
 }

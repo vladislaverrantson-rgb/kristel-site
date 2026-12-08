@@ -38,7 +38,7 @@ export const salon = {
   address: "Новосибирск, ул. Кирова, 25, ТЦ «Галерея №1», 2 этаж",
   hours: "Ежедневно, 11:00–20:00",
   mapUrl: "https://2gis.ru/novosibirsk/firm/141265770991774",
-  mapEmbedUrl: "https://yandex.ru/map-widget/v1/?ll=82.9419622%2C55.01836&z=16&pt=82.9419622,55.01836,pm2gnm",
+  mapEmbedUrl: "https://2gis.ru/novosibirsk/firm/141265770991774/embed",
 };
 
 export function whatsappUrl(message = "Здравствуйте! Хочу уточнить ассортимент салона Kristel.") {
