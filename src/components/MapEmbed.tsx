@@ -15,7 +15,7 @@ export default function MapEmbed({ fallbackHref }: { fallbackHref: string }) {
       link.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
       document.head.appendChild(link);
     }
-    if (!window.L) {
+    if (!(window as any).L) {
       const script = document.createElement("script");
       script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
       script.onload = () => initMap();
@@ -43,7 +43,7 @@ export default function MapEmbed({ fallbackHref }: { fallbackHref: string }) {
     }
 
     return () => {
-      if (window.L && mapRef.current) {
+      if ((window as any).L && mapRef.current) {
         // mapa будет удалена с компонентом
       }
     };
