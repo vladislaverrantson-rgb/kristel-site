@@ -56,7 +56,7 @@ export default async function Home() {
 
         <section className="salon-section" id="salon">
           <div className="salon-image">
-            <Image src="/images/salon-bedroom.jpg" alt="Интерьер салона Kristel — полки с текстилем и одеждой" fill sizes="(max-width: 760px) 100vw, 45vw" />
+            <Image src="/images/salon-bedroom.jpg" alt="Интерьер салона Kristel — полки с текстилем и одеждой" fill sizes="(max-width: 760px) 100vw, 45vw" unoptimized />
           </div>
           <div className="salon-panel">
             <h2>Приходите<br />к нам в салон</h2>
@@ -74,7 +74,7 @@ export default async function Home() {
         </section>
 
         <section className="beach-section">
-          <Image src="/images/beach.jpg" alt="Море, лодки и горный берег" fill sizes="100vw" />
+          <Image src="/images/beach.jpg" alt="Море, лодки и горный берег" fill sizes="100vw" unoptimized />
           <div className="beach-content">
             <p className="beach-label">Купальники и туники</p>
             <h2>Отпуск начинается<br />с хорошей посадки</h2>
