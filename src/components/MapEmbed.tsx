@@ -6,7 +6,11 @@ export default function MapEmbed({ src, title, fallbackHref }: { src: string; ti
   const [failed, setFailed] = useState(false);
 
   if (failed) {
-    return <a className="visit-map-link" href={fallbackHref} target="_blank" rel="noreferrer" aria-label="Открыть карту в 2ГИС" />;
+    return (
+      <a className="visit-map-link" href={fallbackHref} target="_blank" rel="noreferrer" aria-label="Открыть карту в 2ГИС">
+        Открыть карту в 2ГИС ↗
+      </a>
+    );
   }
 
   return <iframe src={src} title={title} allowFullScreen onError={() => setFailed(true)} />;

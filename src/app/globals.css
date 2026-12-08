@@ -563,6 +563,25 @@ blockquote {
   width: 100%;
 }
 
+.visit-map-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(245, 242, 232, 0.92);
+  color: #464300;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-align: center;
+  padding: 0 28px;
+  backdrop-filter: blur(6px);
+  z-index: 2;
+}
+
+.visit-map-link:hover {
+  background: rgba(245, 242, 232, 1);
+}
+
 .visit-section h2 {
   color: var(--olive);
   margin-bottom: 32px;
