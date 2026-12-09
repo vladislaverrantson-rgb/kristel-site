@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /add-tovar
+Disallow: /studio
+Disallow: /api/
